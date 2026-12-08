@@ -1,0 +1,17 @@
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pawan-pencilart"
+version = "1.0.0"
+description = "A Python library to convert images into pencil sketches"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "opencv-python"
+]
+
+[tool.setuptools.packages.find]
+include = ["pencilart*"]
